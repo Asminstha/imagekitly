@@ -1,0 +1,6 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": { "types": [] },
+  "include": ["src/**/*.ts", "src/**/*.tsx", "tests/shims/*.d.ts"],
+  "exclude": ["src/vite-env.d.ts"]
+}

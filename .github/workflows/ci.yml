@@ -1,0 +1,24 @@
+name: CI
+on:
+  push: { branches: [main] }
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20, cache: npm }
+      - run: npm ci || npm install
+      - run: npm run typecheck:engine
+      - run: npm test
+      - run: npm run build
+        env:
+          VITE_SITE_URL: https://example.pages.dev
+          VITE_CONTACT_EMAIL: security@example.com
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:e2e
+      - name: Dependency audit (production, high+)
+        run: npm audit --omit=dev --audit-level=high
