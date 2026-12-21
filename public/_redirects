@@ -1,2 +1,1 @@
-# SPA fallback for client-side routes (Cloudflare Pages). Pre-rendered route folders in dist/ win over this rule.
-/*    /index.html   200
+# Intentionally empty. Client-side routes are handled by "not_found_handling" in wrangler.jsonc.
