@@ -1,34 +1,39 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#f6f3ee" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#101114" media="(prefers-color-scheme: dark)" />
-    <meta name="color-scheme" content="light dark" />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <!-- Applies the saved/system theme before first paint (external file so the CSP can forbid inline scripts) -->
-    <script src="/theme-init.js"></script>
-    <link rel="stylesheet" href="/preloader.css" />
-    <title>ImageKitly — Your Complete Online Image Toolkit</title>
-    <meta name="description" content="Free online image converter, compressor and resizer. Convert JPG, PNG, WebP, AVIF and HEIC, compress to a target size, resize and edit, all privately in your browser." />
-  </head>
-  <body>
-    <div id="ik-preloader" role="status" aria-live="polite" aria-label="Loading ImageKitly">
-      <div class="ik-pl-inner">
-        <svg class="ik-pl-logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
-          <rect x="1" y="1" width="30" height="30" rx="8" fill="#15161a" />
-          <path d="M7 12V7h5M25 12V7h-5M7 20v5h5M25 20v5h-5" stroke="#ff5b1f" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round" />
-          <circle class="ik-pl-dot" cx="16" cy="16" r="3.6" fill="#ff5b1f" />
-        </svg>
-        <p class="ik-pl-name">Image<span>Kitly</span></p>
-        <p class="ik-pl-slogan">Your Complete Online Image Toolkit</p>
-        <div class="ik-pl-bar" aria-hidden="true"></div>
-      </div>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f6f3ee" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#101114" media="(prefers-color-scheme: dark)" />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <!-- Applies the saved/system theme before first paint (external file so the CSP can forbid inline scripts) -->
+  <script src="/theme-init.js"></script>
+  <link rel="stylesheet" href="/preloader.css" />
+  <title>ImageKitly — Your Complete Online Image Toolkit</title>
+  <meta name="description"
+    content="Free online image converter, compressor and resizer. Convert JPG, PNG, WebP, AVIF and HEIC, compress to a target size, resize and edit, all privately in your browser." />
+</head>
+
+<body>
+  <div id="ik-preloader" role="status" aria-live="polite" aria-label="Loading ImageKitly">
+    <div class="ik-pl-inner">
+      <svg class="ik-pl-logo" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <rect x="1" y="1" width="30" height="30" rx="8" fill="#15161a" />
+        <path d="M7 12V7h5M25 12V7h-5M7 20v5h5M25 20v5h-5" stroke="#ff5b1f" stroke-width="2.6" fill="none"
+          stroke-linecap="round" stroke-linejoin="round" />
+        <circle class="ik-pl-dot" cx="16" cy="16" r="3.6" fill="#ff5b1f" />
+      </svg>
+      <p class="ik-pl-name">Image<span>Kitly</span></p>
+      <p class="ik-pl-slogan">Your Complete Online Image Toolkit</p>
+      <div class="ik-pl-bar" aria-hidden="true"></div>
     </div>
-    <div id="root"></div>
-    <script src="/preloader.js"></script>
-    <noscript>ImageKitly needs JavaScript and WebAssembly to convert images privately in your browser.</noscript>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+  </div>
+  <div id="root"></div>
+  <script src="/preloader.js"></script>
+  <noscript>ImageKitly needs JavaScript and WebAssembly to convert images privately in your browser.</noscript>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+
 </html>
